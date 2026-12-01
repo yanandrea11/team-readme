@@ -6,6 +6,12 @@ This is fore CS3, Section Sodium, under sir martin spell. We are second-year BS 
 |------|------|-----------------|
 | Iannah Gonzales | Repository owner | [yanandrea11](https://github.com/yanadrea11) |
 | RonaldJr. Bromeo | Collaborator | [sckm3b4ls](https://github.com/sckm3b4ls) |
+
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Facebook Messenger
 ## Contact
 Ask us questions through the Issues tab.
 
