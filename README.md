@@ -1,6 +1,6 @@
 # Gonzales, Bromeo
 ## About
-This repository is for our branching and merge conflict activity.
+We are second-year BS Computer Science students.
 ## Members
 | Name | Role | GitHub Username |
 |------|------|-----------------|
