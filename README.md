@@ -1,6 +1,6 @@
 # Gonzales, Bromeo
 ## About
-This repository is for our branching and merge conflict activity.
+This is fore CS3, Section Sodium, under sir martin spell
 ## Members
 | Name | Role | GitHub Username |
 |------|------|-----------------|
