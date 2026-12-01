@@ -1,6 +1,6 @@
 # Gonzales, Bromeo
 ## About
-We are second-year BS Computer Science students.
+This is fore CS3, Section Sodium, under sir martin spell. We are second-year BS Computer Science students.
 ## Members
 | Name | Role | GitHub Username |
 |------|------|-----------------|
