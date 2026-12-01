@@ -1,4 +1,12 @@
 # Gonzales, Bromeo
+
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
 ## About
 This is fore CS3, Section Sodium, under sir martin spell. We are second-year BS Computer Science students.
 ## Members
